@@ -15,12 +15,6 @@ This collection covers **10 practicals across five units**. Each SQL file includ
 | [4 · Normalization](Unit_4/README.md) | [Q4.1 Dependencies and candidate keys](Unit_4/Unit_4_Q4_1.sql) | [Q4.2 Order normalization to BCNF](Unit_4/Unit_4_Q4_2.sql) |
 | [5 · Programming and security](Unit_5/README.md) | [Q5.1 Payroll function and procedure](Unit_5/Unit_5_Q5_1.sql) | [Q5.2 Audit trigger and permissions](Unit_5/Unit_5_Q5_2.sql) |
 
-**Diagrams** · [Three-schema architecture](Unit_1/university_architecture.svg) · [Placement ER model](Unit_2/placement_er.svg)
-
-## Execution status
-
-The SQL scripts have not been run. The `*_expected.md` files in each unit's `outputs/` folder contain worked examples calculated from the sample data. Actual execution logs or screenshots are still required for evaluation.
-
 ## Running the practicals in a lab
 
 Use an isolated, local PostgreSQL 18 installation. Open Terminal in the directory containing this README. The example assumes the local lab login is `postgres`. Substitute the lab login if it differs. The programs use separate schemas such as `u1q1` and `u1q2` in one database.
